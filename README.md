@@ -66,7 +66,7 @@ Security model: anyone can read rows where `published = true`. Writes are only a
 
 1. Push this repo to GitHub.
 2. [vercel.com/new](https://vercel.com/new) → import the repo (framework: Next.js, no config needed).
-3. Add these environment variables: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `NEXT_PUBLIC_SITE_URL` (your Vercel URL or custom domain). **Don't** add the service-role key.
+3. Add these environment variables: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL` (your Vercel URL or custom domain). **Don't** add the service-role key.
 4. Deploy. Every push to `main` redeploys automatically.
 
 ## Customising
